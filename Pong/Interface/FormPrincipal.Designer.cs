@@ -104,6 +104,7 @@ namespace Pong.Interface
             lblControles.TextAlign = ContentAlignment.MiddleRight;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            Font = new Font("Segoe UI", 9F);
             BackColor = Color.FromArgb(40, 40, 40);
             ClientSize = new Size(840, 620);
             Controls.Add(lblControles);
